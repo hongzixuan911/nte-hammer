@@ -1,0 +1,102 @@
+{
+  "window_size": [
+    2559,
+    1599
+  ],
+  "elements": {
+    "start": {
+      "rect": [
+        2113,
+        1371,
+        358,
+        98
+      ],
+      "threshold": 0.8
+    },
+    "hammer": {
+      "rect": [
+        48,
+        670,
+        192,
+        190
+      ],
+      "threshold": 0.8
+    },
+    "ingame_exit": {
+      "rect": [
+        22,
+        20,
+        80,
+        88
+      ],
+      "threshold": 0.8
+    },
+    "exit": {
+      "rect": [
+        825,
+        1155,
+        376,
+        85
+      ],
+      "threshold": 0.93
+    },
+    "claim": {
+      "rect": [
+        1349,
+        1155,
+        392,
+        85
+      ],
+      "threshold": 0.93
+    },
+    "stars": {
+      "type": "gold3",
+      "rect": [
+        2405,
+        214,
+        65,
+        234
+      ],
+      "bands": [
+        [
+          10,
+          52
+        ],
+        [
+          95,
+          137
+        ],
+        [
+          181,
+          223
+        ]
+      ],
+      "min_gold": 150,
+      "threshold": 0.9
+    }
+  },
+  "search_pad": 4,
+  "size_tolerance": 4,
+  "default_threshold": 0.78,
+  "star_threshold": 0.9,
+  "hammer_offset": [
+    0,
+    0
+  ],
+  "hammer_interval": 0.5,
+  "hammer_hold": 0.012,
+  "optional_stage": "",
+  "stage_click_interval": 0.6,
+  "exit_choice": "claim",
+  "park_cursor": true,
+  "auto_bind": false,
+  "timings": {
+    "click_settle": 0.25,
+    "wait_start": 20.0,
+    "wait_hammer": 10.0,
+    "hammer_gone_grace": 1.0,
+    "finish": 8.0,
+    "wait_exit": 6.0
+  },
+  "probe_interval": 0.15
+}
